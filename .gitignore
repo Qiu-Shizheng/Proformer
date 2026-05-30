@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Analysis artifacts
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Large data folders
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.h5
+*.hdf5
+
+# Configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Large generated documents and figures
+*.docx
+*.pdf
+*.pptx
+*.ai
+*.tif
+*.tiff
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

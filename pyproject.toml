@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proformer"
+version = "0.1.0"
+description = "Transformer model for disease prediction from proteomic profiles with ProteinBERT-derived protein embeddings."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "ProFormer contributors"}
+]
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "scikit-learn>=1.2",
+  "torch>=2.0",
+  "tqdm>=4.64"
+]
+
+[project.optional-dependencies]
+proteinbert = [
+  "tensorflow>=2.8",
+  "keras>=2.8"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
